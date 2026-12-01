@@ -66,7 +66,7 @@ const CREDIBILITY = [
   {
     icon: Terminal,
     title: "Principal AI Strategist & Technology Consultant",
-    body: "15+ years spent building and running production infrastructure, not just advising on it. CPD (Continuing Professional Development) certified AI Agents builder.",
+    body: "15+ years spent building and running production infrastructure, not just advising on it. Certified AI Agent Builder through AI InnoVision's CPD-accredited program.",
   },
 ];
 

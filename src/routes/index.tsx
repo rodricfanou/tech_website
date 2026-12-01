@@ -607,10 +607,16 @@ function Hero() {
             <Sparkles className="h-3.5 w-3.5 text-primary" />
             AI · Network Infrastructure · Data at scale
           </div>
-          <div className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary backdrop-blur">
+          <a
+            href="https://credsverse.com/credentials/f799ac6a-6b6c-424c-b92c-d3675064137b?preview=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Certified AI Agent Builder — AI InnoVision (CPD-accredited program)"
+            className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary backdrop-blur transition hover:border-primary/70"
+          >
             <BadgeCheck className="h-3.5 w-3.5" />
-            CPD Certified AI Agents Builder
-          </div>
+            Certified AI Agent Builder
+          </a>
         </div>
         <h1 className="mt-6 max-w-5xl text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-bold leading-[1.05]">
           <span className="block">
@@ -788,7 +794,7 @@ function Products() {
       video: "/videos/demo_voice_assistant.mp4",
       poster: "/videos/demo_voice_assistant.png",
       aspect: "16 / 9",
-      desc: "A custom voice agent that answers inbound and outbound calls 24/7, qualifies the request, and books appointments on your calendar.",
+      desc: "A custom voice agent that answers inbound calls 24/7, qualifies the request, and books appointments on your calendar.",
     },
     {
       name: "Mission Control — Your Personal Executive AI Command Center",
