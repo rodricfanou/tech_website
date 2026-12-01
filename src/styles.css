@@ -203,7 +203,7 @@
  */
 
 .marquee-track {
-  animation: marquee-scroll 24s linear infinite;
+  animation: marquee-scroll 48s linear infinite;
 }
 
 @theme inline {
