@@ -1198,6 +1198,13 @@ const CERTIFICATION_BADGES = [
     height: 660,
     href: "https://www.credly.com/badges/0cb1df7c-1ae9-4316-b9ed-2a3816d652ac/embedded",
   },
+  {
+    src: "/logos/certifications/AAI26OFA.jpg",
+    alt: "Oracle AI Foundations Associate",
+    width: 552,
+    height: 276,
+    href: "https://catalog-education.oracle.com/pls/certview/sharebadge?id=667068E9857A5030B16BF748664C48F6F48D6277E538BC024F0E86C27DC72357",
+  },
 ];
 
 function RotatingBadge() {
