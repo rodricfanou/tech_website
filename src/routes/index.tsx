@@ -1201,8 +1201,8 @@ const CERTIFICATION_BADGES = [
   {
     src: "/logos/certifications/improved_OFA_badge.png",
     alt: "Oracle AI Foundations Associate",
-    width: 528,
-    height: 554,
+    width: 660,
+    height: 660,
     href: "https://catalog-education.oracle.com/pls/certview/sharebadge?id=667068E9857A5030B16BF748664C48F6F48D6277E538BC024F0E86C27DC72357",
   },
 ];
